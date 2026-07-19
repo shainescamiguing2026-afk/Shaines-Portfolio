@@ -1,0 +1,250 @@
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121614; /* Dark theme persistent */
+    color: #EAE8E4;
+    font-family: 'DM Sans', sans-serif;
+    padding: 0 4rem;
+    overflow-x: hidden;
+}
+
+/* --- NAVBAR STYLES --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-circle {
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.logo-text h1 {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: #8C8A87;
+    margin-top: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    color: #EAE8E4;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.nav-links a.active {
+    color: #C49A7A; /* Portocaliul cald arămiu */
+}
+
+.btn-download-top {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    color: #EAE8E4;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+
+.btn-download-top:hover {
+    background-color: #EAE8E4;
+    color: #121614;
+}
+
+/* --- LINIE DECORATIVĂ (05 / CONTACT) --- */
+.page-indicator-line {
+    margin-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 0.8rem;
+}
+
+.page-number {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #A3A29E;
+}
+
+/* --- STRUCTURA PENTRU CONTACT --- */
+.contact-section {
+    position: relative;
+    padding: 5rem 0;
+    min-height: 70vh;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 5rem;
+    position: relative;
+    z-index: 2; /* Să stea deasupra textului din fundal */
+}
+
+/* Text stânga */
+.contact-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.8rem;
+    line-height: 1.1;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    color: #EAE8E4;
+    margin-bottom: 2rem;
+}
+
+.contact-title .italic-text {
+    font-style: italic;
+    color: #C49A7A; /* Evidențiere pe portocaliul stins din imaginea ta */
+}
+
+.contact-description {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #A3A29E;
+    max-width: 500px;
+}
+
+/* Listă detalii dreapta (Rândurile interactive) */
+.contact-list {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.contact-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.8rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+    color: inherit;
+    transition: background-color 0.3s ease, padding-left 0.3s ease;
+}
+
+.contact-row:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+    padding-left: 0.8rem;
+}
+
+.contact-row-left {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Cercurile mici cu inițiale (PH, EM, IN) */
+.contact-badge {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #C49A7A;
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.contact-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #8C8A87;
+}
+
+.contact-value {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #EAE8E4;
+}
+
+/* Săgeata din capăt */
+.contact-arrow {
+    font-size: 1.1rem;
+    color: #8C8A87;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-row:hover .contact-arrow {
+    transform: translate(3px, -3px);
+    color: #C49A7A;
+}
+
+/* --- MONOGRAMA "SC" URIASĂ DIN FUNDAL --- */
+.background-huge-text {
+    position: absolute;
+    bottom: -30px;
+    right: -20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 26rem;
+    font-weight: 400;
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.015); /* Extrem de discret, doar o umbră fină în colț */
+    pointer-events: none;
+    z-index: 1;
+    user-select: none;
+}
+
+/* Responsivitate */
+@media (max-width: 1024px) {
+    body { padding: 0 2rem; }
+    .contact-container { grid-template-columns: 1fr; gap: 4rem; }
+    .contact-title { font-size: 3.5rem; }
+    .background-huge-text { font-size: 18rem; }
+}
+
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 1.5rem; text-align: center; }
+    .nav-links { gap: 1.5rem; }
+    .contact-value { font-size: 0.95rem; }
+}

@@ -1,0 +1,245 @@
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121614; /* Dark background identic cu restul site-ului */
+    color: #EAE8E4;
+    font-family: 'DM Sans', sans-serif;
+    padding: 0 4rem;
+    overflow-x: hidden;
+}
+
+/* --- NAVBAR STYLES --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-circle {
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.logo-text h1 {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: #8C8A87;
+    margin-top: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    color: #EAE8E4;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.nav-links a.active {
+    color: #D2C1B0; /* Nuanța de accent */
+}
+
+.btn-download-top {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    color: #EAE8E4;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+
+.btn-download-top:hover {
+    background-color: #EAE8E4;
+    color: #121614;
+}
+
+/* --- CONTAINER TIMELINE / EXPERIENCE --- */
+.experience-section {
+    padding: 5rem 0;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.experience-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #EAE8E4;
+    margin-bottom: 4rem;
+    position: relative;
+}
+
+/* Linia de deasupra cuvântului EXPERIENCE */
+.experience-main-title::after {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background-color: #C49A7A;
+}
+
+/* Structura generală a Timeline-ului */
+.timeline-container {
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Linia verticală care unește cercurile */
+.timeline-line {
+    position: absolute;
+    left: 45px; /* Aliniată perfect pe centrul cercurilor */
+    top: 20px;
+    bottom: 40px;
+    width: 1.5px;
+    background-color: rgba(255, 255, 255, 0.15);
+    z-index: 1;
+}
+
+/* Rândul aferent fiecărui job */
+.timeline-item {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Zona stângă: Cercul cu iconiță */
+.timeline-left {
+    display: flex;
+    justify-content: center;
+}
+
+.timeline-icon-circle {
+    width: 54px;
+    height: 54px;
+    background-color: #1B201E; /* Culoare ușor mai deschisă decât fundalul general */
+    border: 1.5px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    color: #D2C1B0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Zona dreaptă: Detaliile jobului */
+.timeline-right {
+    padding-top: 0.6rem;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.2rem;
+}
+
+.job-title-company h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #EAE8E4;
+}
+
+.job-title-company h4 {
+    font-size: 0.95rem;
+    font-weight: 500;
+    font-style: italic;
+    color: #D2C1B0;
+    margin-top: 3px;
+}
+
+.job-date {
+    font-size: 0.85rem;
+    color: #A3A29E;
+    font-weight: 500;
+}
+
+/* Bullet-uri fine cu text */
+.job-bullets {
+    list-style: none; /* Eliminăm bullet-urile standard din browser */
+}
+
+.job-bullets li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #A3A29E;
+    margin-bottom: 0.6rem;
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+/* Adăugăm un punct/bullet custom discret în locul celui standard */
+.job-bullets li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #C49A7A;
+    font-weight: bold;
+}
+
+/* Adaptabilitate pe mobil și tablete */
+@media (max-width: 768px) {
+    body {
+        padding: 0 2rem;
+    }
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .timeline-left {
+        justify-content: flex-start;
+    }
+    .timeline-line {
+        left: 27px;
+    }
+    .job-header {
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+}

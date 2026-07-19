@@ -1,0 +1,456 @@
+/* Reset și configurări de bază */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121614; /* Aceeași culoare închisă ca prima pagină */
+    color: #EAE8E4;
+    font-family: 'DM Sans', sans-serif;
+    padding: 0 4rem;
+    overflow-x: hidden;
+}
+
+/* --- HEADER / NAVBAR ALINIAT --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-circle {
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.logo-text h1 {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: #8C8A87;
+    margin-top: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    color: #EAE8E4;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.nav-links a.active {
+    color: #D2C1B0; /* Bejul arămiu pentru pagina activă */
+}
+
+.btn-download-top {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    color: #EAE8E4;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+
+.btn-download-top:hover {
+    background-color: #EAE8E4;
+    color: #121614;
+}
+
+/* --- LINIE DECORATIVĂ (01 / PROFILE) --- */
+.page-indicator-line {
+    margin-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 0.8rem;
+}
+
+.page-number {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #A3A29E;
+}
+
+/* --- STRUCTURA DE CONȚINUT ABOUT --- */
+.about-section {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 4rem 0;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 5rem;
+    align-items: center;
+    width: 100%;
+}
+
+/* Stânga: Imagine */
+.about-image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+}
+
+.about-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.decorative-corner {
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    width: 40px;
+    height: 40px;
+    border-top: 2px solid #C49A7A;
+    border-left: 2px solid #C49A7A;
+}
+
+.image-floating-card {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background-color: #1B201E; /* Caseta închisă adaptată la fundal */
+    padding: 1rem 1.5rem;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    border-radius: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.image-floating-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #D2C1B0;
+    font-weight: 700;
+}
+
+.image-floating-card p {
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: #A3A29E;
+    margin-top: 2px;
+}
+
+/* Dreapta: Text */
+.about-subtitle {
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: #D2C1B0;
+    margin-bottom: 1.5rem;
+}
+
+.about-subtitle .dash {
+    margin-right: 0.5rem;
+}
+
+.about-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    line-height: 1.1;
+    font-weight: 400;
+    color: #EAE8E4;
+    margin-bottom: 2.5rem;
+    letter-spacing: -1.5px;
+}
+
+.about-title .italic-text {
+    font-style: italic;
+    color: #D2C1B0;
+}
+
+/* Grid-ul de text pe două coloane */
+.about-grid-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #A3A29E;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 2.5rem;
+}
+
+/* Secțiunea cu bife */
+.about-features-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem 2rem;
+    margin-bottom: 3rem;
+}
+
+.feature-item {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #EAE8E4;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.checkmark {
+    color: #8CA795; /* Verdele fin de pe prima pagină */
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.link-action {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #D2C1B0;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: opacity 0.3s;
+}
+
+.link-action:hover {
+    opacity: 0.7;
+}
+
+/* Responsivitate */
+@media (max-width: 1024px) {
+    body { padding: 0 2rem; }
+    .about-container { grid-template-columns: 1fr; gap: 4rem; }
+    .about-image-wrapper { margin: 0 auto; }
+    .about-title { font-size: 3.5rem; }
+}
+
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 1.5rem; text-align: center; }
+    .nav-links { gap: 1.5rem; }
+    .about-grid-text, .about-features-list { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+
+
+
+/* --- ADĂUGARE SECȚIUNE SKILLS --- */
+.skills-section {
+    padding: 5rem 0 8rem 0;
+}
+
+.skills-header-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 4rem;
+    align-items: flex-end;
+    margin-bottom: 5rem;
+}
+
+.skills-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.8rem;
+    line-height: 1.1;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    color: #EAE8E4;
+}
+
+.skills-description-area p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #A3A29E;
+    max-width: 440px;
+}
+
+/* Structura grid cu cele 2 coloane de skill-uri */
+.skills-display-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 5rem; /* 5rem distanță pe orizontală între coloane */
+}
+
+.skills-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem; /* Distanță între linii */
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.skill-name {
+    color: #EAE8E4;
+    letter-spacing: 0.3px;
+}
+
+.skill-percentage {
+    color: #8C8A87;
+    font-size: 0.8rem;
+}
+
+/* Fundalul barei (linia gri închisă) */
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+/* Umplutura barei (linia verde pal specifică site-ului tău) */
+.progress-fill {
+    height: 100%;
+    background-color: #8CA795; /* Verdele fin și curat din imagine */
+    border-radius: 2px;
+}
+
+/* Responsivitate pentru ecrane mai mici */
+@media (max-width: 1024px) {
+    .skills-main-title { font-size: 3.5rem; }
+    .skills-header-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .skills-display-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+
+
+
+
+/* --- STRUCTURĂ AUTOMATĂ ANTI-EROARE TOOLS (COMPLET NATIV) --- */
+.tools-section {
+    padding: 4rem 0 8rem 0;
+}
+
+.tools-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #EAE8E4;
+    margin-bottom: 4rem;
+    position: relative;
+}
+
+.tools-main-title::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    margin-left: 1.5rem;
+    width: 60px;
+    height: 2px;
+    background-color: #C49A7A;
+}
+
+.tools-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem 2rem;
+}
+
+.tool-category-box {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 2.5rem 1.5rem 1.8rem 1.5rem;
+    position: relative;
+    background-color: rgba(255, 255, 255, 0.005);
+}
+
+.tool-category-box.full-width {
+    grid-column: span 2;
+}
+
+.category-label {
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    background-color: #121614; 
+    padding: 0 10px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #8C8A87;
+    text-transform: uppercase;
+}
+
+.category-tools-flex {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+}
+
+.tool-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    width: 100px;
+    text-align: center;
+}
+
+.tool-name {
+    color: #A3A29E;
+    font-size: 0.8rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* Controlul direct al elementelor vectoriale native */
+.brand-svg-native {
+    width: 42px;
+    height: 42px;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.tool-card:hover .brand-svg-native {
+    transform: scale(1.1);
+}
+
+@media (max-width: 900px) {
+    .tools-grid-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+    .tool-category-box.full-width { grid-column: span 1; }
+    .category-tools-flex { gap: 1.8rem; justify-content: center; }
+}

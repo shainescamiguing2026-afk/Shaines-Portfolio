@@ -1,0 +1,274 @@
+/* Reset și configurări de bază */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121614; /* Fundalul închis premium din imagine */
+    color: #EAE8E4; /* Textul alb-crem cald */
+    font-family: 'DM Sans', sans-serif;
+    padding: 0 4rem;
+    overflow-x: hidden;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-circle {
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.logo-text h1 {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: #8C8A87;
+    margin-top: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    color: #EAE8E4;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: opacity 0.3s, color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    opacity: 1;
+    color: #C1D0C4;
+}
+
+.btn-download-top {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    color: #EAE8E4;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-download-top:hover {
+    background-color: #EAE8E4;
+    color: #121614;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 4rem 0;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 4rem;
+    align-items: center;
+    width: 100%;
+}
+
+/* Conținut text (stânga) */
+.availability-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    color: #A3A29E;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.availability-badge .dot {
+    width: 7px;
+    height: 7px;
+    background-color: #8CA795; /* Bulina verde pentru disponibilitate */
+    border-radius: 50%;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 5.5rem;
+    line-height: 1.05;
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin-bottom: 2.5rem;
+}
+
+.hero-title .italic-text {
+    font-style: italic;
+    color: #D2C1B0; /* Bejul arămiu pentru textul cursiv */
+}
+
+.hero-description {
+    font-size: 1.15rem;
+    color: #A3A29E;
+    max-width: 540px;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary {
+    background-color: #C1D0C4; /* Butonul verde pal */
+    color: #121614;
+    padding: 1rem 1.8rem;
+    border: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 2px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #a8bba8;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+.btn-secondary {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #EAE8E4;
+    padding: 1rem 1.8rem;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 2px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Zona de imagine (dreapta) */
+.hero-image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    justify-self: center;
+}
+
+.profile-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+}
+
+.decorative-border {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 100%;
+    height: 90%;
+    border: 1px solid #C49A7A; /* Chenarul minimalist fin din spate */
+    z-index: 1;
+}
+
+.experience-badge {
+    position: absolute;
+    bottom: -30px;
+    left: -40px;
+    width: 110px;
+    height: 110px;
+    background-color: #C49A7A; /* Insigna rotundă bej-oranj */
+    border-radius: 50%;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+    color: #121614;
+}
+
+.badge-number {
+    font-size: 2rem;
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.badge-text {
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+    margin-top: 2px;
+}
+
+.image-footer-text {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.6);
+    z-index: 3;
+    font-weight: bold;
+}
+
+/* Responsivitate (Tablete & Telefoane) */
+@media (max-width: 1024px) {
+    body { padding: 0 2rem; }
+    .hero-title { font-size: 4rem; }
+    .hero-container { grid-template-columns: 1fr; gap: 5rem; }
+    .hero-image-wrapper { margin-top: 2rem; }
+}
+
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 1.5rem; text-align: center; }
+    .nav-links { gap: 1.5rem; }
+    .hero-title { font-size: 3rem; }
+    .hero-actions { flex-direction: column; }
+}
