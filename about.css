@@ -358,99 +358,189 @@ body {
 
 
 
-/* --- STRUCTURĂ AUTOMATĂ ANTI-EROARE TOOLS (COMPLET NATIV) --- */
+
+
+
+/* =========================================================
+   SECȚIUNE TOOLS - IZOLATĂ COMPLET (Nu afectează restul paginii)
+   ========================================================= */
+
 .tools-section {
-    padding: 4rem 0 8rem 0;
+    width: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #ffffff;
 }
 
-.tools-main-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.2rem;
-    font-weight: 700;
-    letter-spacing: 2px;
-    color: #EAE8E4;
-    margin-bottom: 4rem;
-    position: relative;
-}
-
-.tools-main-title::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    margin-left: 1.5rem;
-    width: 60px;
-    height: 2px;
-    background-color: #C49A7A;
-}
-
-.tools-grid-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3.5rem 2rem;
-}
-
-.tool-category-box {
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 6px;
-    padding: 2.5rem 1.5rem 1.8rem 1.5rem;
-    position: relative;
-    background-color: rgba(255, 255, 255, 0.005);
-}
-
-.tool-category-box.full-width {
-    grid-column: span 2;
-}
-
-.category-label {
-    position: absolute;
-    top: -10px;
-    left: 20px;
-    background-color: #121614; 
-    padding: 0 10px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    color: #8C8A87;
-    text-transform: uppercase;
-}
-
-.category-tools-flex {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 2.5rem;
-}
-
-.tool-card {
+/* --- TITLU PRINCIPAL --- */
+.tools-section .tools-title-wrapper {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.8rem;
-    width: 100px;
-    text-align: center;
+    justify-content: center;
+    margin-bottom: 30px;
 }
 
-.tool-name {
-    color: #A3A29E;
-    font-size: 0.8rem;
-    font-weight: 500;
+.tools-section .title-badge {
+    background: #191c28;
+    border: 1px solid #1e2230;
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+}
+
+.tools-section .briefcase-icon {
+    font-size: 20px;
+}
+
+.tools-section .tools-main-title {
+    font-size: 28px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ffffff;
+    margin: 0 0 10px 0;
+}
+
+.tools-section .title-underline {
+    height: 3px;
+    width: 50px;
+    background-color: #a83232;
+    border-radius: 2px;
+}
+
+/* --- STRUCTURĂ GRID REPARATĂ --- */
+.tools-section .tools-grid-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.tools-section .tools-row {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+/* Rândul 1 */
+.tools-section .tools-row.row-1 .box-crm {
+    flex: 1;
+}
+.tools-section .tools-row.row-1 .box-email {
+    flex: 2;
+}
+
+/* Rândul 2 (50% - 50%) */
+.tools-section .tools-row.row-2 .tool-category-box {
+    flex: 1;
+}
+
+/* Rândul 3 (Full Width) */
+.tools-section .tools-row.row-3 .tool-category-box {
+    flex: 1;
+}
+
+/* --- CASETE CATEGORII --- */
+.tools-section .tool-category-box {
+    background-color: #12151e;
+    border: 1px solid #1e2230;
+    border-radius: 20px;
+    padding: 25px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+/* --- HEADER CATEGORIE --- */
+.tools-section .category-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.tools-section .category-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff;
     white-space: nowrap;
+    text-transform: uppercase;
 }
 
-/* Controlul direct al elementelor vectoriale native */
-.brand-svg-native {
-    width: 42px;
-    height: 42px;
+.tools-section .header-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.02));
+    position: relative;
+}
+
+.tools-section .header-line::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    background-color: #94a3b8;
+    border-radius: 50%;
+}
+
+/* --- ALINIERE SI MARIME TOOL-URI --- */
+.tools-section .category-tools-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 15px;
+}
+
+.tools-section .box-crm .category-tools-flex {
+    justify-content: space-around;
+}
+
+.tools-section .tool-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex: 1;
+    gap: 10px;
+}
+
+.tools-section .tool-img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    border-radius: 12px;
     display: block;
-    transition: transform 0.2s ease;
 }
 
-.tool-card:hover .brand-svg-native {
-    transform: scale(1.1);
+.tools-section .tool-name {
+    font-size: 12px;
+    line-height: 1.3;
+    font-weight: 500;
+    color: #94a3b8;
+    width: 100%;
+    white-space: normal;
+    word-break: break-word;
+    display: block;
 }
 
+/* MEDIA QUERIES PENTRU MOBIL */
 @media (max-width: 900px) {
-    .tools-grid-layout { grid-template-columns: 1fr; gap: 2.5rem; }
-    .tool-category-box.full-width { grid-column: span 1; }
-    .category-tools-flex { gap: 1.8rem; justify-content: center; }
+    .tools-section .tools-row {
+        flex-direction: column;
+    }
+    .tools-section .category-tools-flex {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
 }

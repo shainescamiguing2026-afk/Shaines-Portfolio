@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About - Shaines Camiguing</title>
     <!-- Legăm fișierul nou de CSS dedicat paginii About -->
-    <link rel="stylesheet" href="about.css"> 
+    <link rel="stylesheet" href="about.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -30,7 +30,7 @@
             <a href="contact.html">CONTACT</a>
         </nav>
         <div class="nav-cta">
-            <a href="cv.pdf" download class="btn-download-top">
+            <a href="./resume/Shaines_Camiguing_Resume.pdf" download="Shaines_Camiguing_Resume.pdf" download class="btn-download-top">
                 DOWNLOAD CV <span>↓</span>
             </a>
         </div>
@@ -44,12 +44,12 @@
     <!-- Conținutul paginii About -->
     <main class="about-section">
         <div class="about-container">
-            
+
             <!-- Partea stângă: Imaginea de profil -->
             <div class="about-image-wrapper">
                 <div class="decorative-corner"></div>
-                <img src="images/shainesPortfolioPic.jpeg" alt="About Profile Picture" class="about-img">
-                
+                <img src="images/shaines-about-page-pic.jpeg" alt="About Profile Picture" class="about-img">
+
                 <!-- Caseta mică text suprapusă jos pe imagine -->
                 <div class="image-floating-card">
                     <h3>Clear systems.</h3>
@@ -62,7 +62,7 @@
                 <div class="about-subtitle">
                     <span class="dash">—</span> A USEFUL PAIR OF HANDS
                 </div>
-                
+
                 <h2 class="about-title">
                     I make busy <br> operations <br> feel <span class="italic-text">considered.</span>
                 </h2>
@@ -97,7 +97,7 @@
     </main>
 
     <!-- Păstrezi main-ul tău existent neatins, iar imediat sub el adaugi asta: -->
-    
+
     <!-- Linia superioară fină cu numărul paginii pentru Skills -->
     <div class="page-indicator-line">
         <span class="page-number">02 / SKILLS</span>
@@ -118,7 +118,7 @@
 
         <!-- Grid-ul cu cele două coloane de bare de progres -->
         <div class="skills-display-grid">
-            
+
             <!-- Coloana Stângă -->
             <div class="skills-column">
                 <!-- Skill 1 -->
@@ -252,135 +252,163 @@
 
 
 
-<!-- Linia superioară fină pentru secțiunea Tools -->
-    <div class="page-indicator-line">
-        <span class="page-number">04 / TOOLS I USE</span>
-    </div>
 
-    <!-- Secțiunea de Tools structurată pe categorii -->
+
+
     <section class="tools-section">
-        <h2 class="tools-main-title">TOOLS I USE</h2>
-        
+        <div class="tools-title-wrapper">
+            <div class="title-badge"><span class="briefcase-icon">💼</span></div>
+            <h2 class="tools-main-title">TOOLS I USE</h2>
+            <span class="title-underline"></span>
+        </div>
+
         <div class="tools-grid-layout">
-            
-            <!-- CRM & CUSTOMER SUPPORT -->
-            <div class="tool-category-box">
-                <span class="category-label">CRM & CUSTOMER SUPPORT</span>
-                <div class="category-tools-flex">
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#00A1E0" d="M17.75 8.12c-.17 0-.34.02-.5.05A5.25 5.25 0 007.2 6.64a5.22 5.22 0 00-4.8 3.5 3.75 3.75 0 00.32 7.22h15a4.5 4.5 0 000-9.24z"/></svg>
-                        <span class="tool-name">Salesforce</span>
+
+            <div class="tools-row row-1">
+                <div class="tool-category-box box-crm">
+                    <div class="category-header">
+                        <span class="category-label">CRM & CUSTOMER SUPPORT</span>
+                        <div class="header-line"></div>
                     </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#00A1E0" d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
-                        <span class="tool-name">Five9</span>
+                    <div class="category-tools-flex">
+                        <div class="tool-card">
+                            <img src="images/salesforce.png" alt="Salesforce" class="tool-img">
+                            <span class="tool-name">Salesforce</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/five9.png" alt="Five9" class="tool-img">
+                            <span class="tool-name">Five9</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-category-box box-email">
+                    <div class="category-header">
+                        <span class="category-label">EMAIL OUTREACH & WARM-UP</span>
+                        <div class="header-line"></div>
+                    </div>
+                    <div class="category-tools-flex">
+                        <div class="tool-card">
+                            <img src="images/smartlead.png" alt="Smartlead" class="tool-img">
+                            <span class="tool-name">Smartlead</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/instantly.png" alt="Instantly" class="tool-img">
+                            <span class="tool-name">Instantly</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/reachinbox.png" alt="ReachInbox" class="tool-img">
+                            <span class="tool-name">ReachInbox</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/emailbison.png" alt="EmailBison" class="tool-img">
+                            <span class="tool-name">EmailBison</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/plusVibe.png" alt="PlusVibe" class="tool-img">
+                            <span class="tool-name">PlusVibe</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/cloudflare.png" alt="Cloudflare" class="tool-img">
+                            <span class="tool-name">Cloudflare</span>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- EMAIL OUTREACH & AUTOMATION -->
-            <div class="tool-category-box">
-                <span class="category-label">EMAIL OUTREACH & AUTOMATION</span>
-                <div class="category-tools-flex">
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#FF5A1F" d="M12 2L2 22h20L12 2zm0 6l6 10H6l6-10z"/></svg>
-                        <span class="tool-name">Smartlead</span>
+            <!-- RÂNDUL 2: LĂȚIMI EXACT EGALE 50% - 50% (Câte 4 unelte fiecare) -->
+            <div class="tools-row row-2">
+                <div class="tool-category-box">
+                    <div class="category-header">
+                        <span class="category-label">DOMAIN & DNS MANAGEMENT</span>
+                        <div class="header-line"></div>
                     </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#0076FF" d="M19 9h-6l3-7L5 15h6l-3 7 11-13z"/></svg>
-                        <span class="tool-name">Instantly</span>
+                    <div class="category-tools-flex">
+                        <div class="tool-card">
+                            <img src="images/godaddy.png" alt="GoDaddy" class="tool-img">
+                            <span class="tool-name">GoDaddy</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/porkbun.png" alt="Porkbun" class="tool-img">
+                            <span class="tool-name">Porkbun</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/namecheap.png" alt="Namecheap" class="tool-img">
+                            <span class="tool-name">Namecheap</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/cloudflare.png" alt="Cloudflare" class="tool-img">
+                            <span class="tool-name">Cloudflare</span>
+                        </div>
                     </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#5850EC"/><text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="11" font-weight="bold" font-family="sans-serif">SH</text></svg>
-                        <span class="tool-name">Snov.io</span>
+                </div>
+
+                <div class="tool-category-box">
+                    <div class="category-header">
+                        <span class="category-label">COMMUNICATION & COLLABORATION</span>
+                        <div class="header-line"></div>
+                    </div>
+                    <div class="category-tools-flex">
+                        <div class="tool-card">
+                            <img src="images/slack.png" alt="Slack" class="tool-img">
+                            <span class="tool-name">Slack</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/zoom.png" alt="Zoom" class="tool-img">
+                            <span class="tool-name">Zoom</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/whatsapp.png" alt="WhatsApp" class="tool-img">
+                            <span class="tool-name">WhatsApp</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/gmail.png" alt="Gmail" class="tool-img">
+                            <span class="tool-name">Gmail</span>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- EMAIL DELIVERABILITY & WARM-UP -->
-            <div class="tool-category-box">
-                <span class="category-label">EMAIL DELIVERABILITY & WARM-UP</span>
-                <div class="category-tools-flex">
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="11" fill="#111111"/><path d="M7 9l3 4h4l3-4-5 2-5-2z" fill="#E5A93C"/></svg>
-                        <span class="tool-name">Woodpecker</span>
+            <!-- RÂNDUL 3: Lățime completă jos -->
+            <div class="tools-row row-3">
+                <div class="tool-category-box">
+                    <div class="category-header">
+                        <span class="category-label">PRODUCTIVITY & DOCUMENTATION</span>
+                        <div class="header-line"></div>
                     </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="11" fill="#005A9C"/><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z" fill="white"/></svg>
-                        <span class="tool-name">Pluuvibe</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="5" fill="#0284C7"/><path d="M4 6l8 5.5L20 6v12H4V6zm2 2v8h12V8l-6 4-6-4z" fill="white"/></svg>
-                        <span class="tool-name">Reachinbox</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#5850EC"/><text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="12" font-weight="bold" font-family="sans-serif">S</text></svg>
-                        <span class="tool-name">Snov.io</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- DOMAIN & DNS MANAGEMENT -->
-            <div class="tool-category-box">
-                <span class="category-label">DOMAIN & DNS MANAGEMENT</span>
-                <div class="category-tools-flex">
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="11" fill="#00B0B0"/><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" fill="white"/></svg>
-                        <span class="tool-name">GoDaddy</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="11" fill="#F43F5E"/><circle cx="12" cy="12" r="4" fill="white"/></svg>
-                        <span class="tool-name">Porkbun</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#F38020" d="M23.63 16.27a3.86 3.86 0 00-3.37-3.69 6.2 6.2 0 00-11.36-2.58 4.2 4.2 0 00-4.66 5.56A3.86 3.86 0 003.86 21h16.28a3.86 3.86 0 003.49-4.73z"/></svg>
-                        <span class="tool-name">Cloudflare</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- EMAIL & PRODUCTIVITY -->
-            <div class="tool-category-box full-width">
-                <span class="category-label">EMAIL & PRODUCTIVITY</span>
-                <div class="category-tools-flex">
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#4285F4" d="M23.49 12.27c0-.81-.07-1.59-.2-2.34H12v4.43h6.44a5.5 5.5 0 0 1-2.39 3.61v3h3.86c2.26-2.08 3.58-5.14 3.58-8.7z"/><path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.95-2.91l-3.86-3c-1.07.72-2.44 1.15-4.09 1.15-3.15 0-5.82-2.13-6.77-5H1.27v3.1A11.99 11.99 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.23 14.24a7.17 7.17 0 0 1 0-4.48V6.66H1.27a11.99 11.99 0 0 0 0 10.68l3.96-3.1z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.43-3.43A11.95 11.95 0 0 0 12 0 11.99 11.99 0 0 0 1.27 6.66l3.96 3.1c.95-2.87 3.62-5 6.77-5z"/></svg>
-                        <span class="tool-name">Google Workspace</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#EA4335" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                        <span class="tool-name">Gmail</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#0066DA" d="M15.42 2H8.58L2 13.36l3.42 5.92L12 8.04z"/><path fill="#00A85D" d="M22 13.36L18.58 7.44H5.42L2 13.36l3.42 5.92h13.16z"/><path fill="#FFD200" d="M18.58 7.44L12 18.72l-3.42-5.92L12 8.04h6.58z"/></svg>
-                        <span class="tool-name">Google Drive</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#0F9D58" d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-4H8V8h5v2z"/></svg>
-                        <span class="tool-name">Google Sheets</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#4285F4" d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-4H8V8h5v2z"/></svg>
-                        <span class="tool-name">Google Docs</span>
-                    </div>
-                    <!-- Microsoft Excel SVG Complet Nativ -->
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#107C41" d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z"/><path fill="#fff" d="M8 10h3v2H8v-2zm0 3h3v2H8v-2zm4-3h4v2h-4v-2zm0 3h4v2h-4v-2z"/><path fill="#107C41" d="M4 7h5v10H4z"/><text x="6" y="14" fill="white" font-size="8" font-weight="bold" font-family="sans-serif">X</text></svg>
-                        <span class="tool-name">Microsoft Excel</span>
-                    </div>
-                    <!-- Microsoft Word SVG Complet Nativ -->
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#1B365D" d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z"/><path fill="#fff" d="M8 10h8v2H8v-2zm0 3h8v2H8v-2z"/><path fill="#1B365D" d="M4 7h5v10H4z"/><text x="6" y="14" fill="white" font-size="8" font-weight="bold" font-family="sans-serif">W</text></svg>
-                        <span class="tool-name">Microsoft Word</span>
-                    </div>
-                    <!-- Microsoft PowerPoint SVG Complet Nativ -->
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#C43E1C" d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z"/><circle cx="12" cy="13" r="3" fill="white"/><path fill="#C43E1C" d="M4 7h5v10H4z"/><text x="6" y="14" fill="white" font-size="8" font-weight="bold" font-family="sans-serif">P</text></svg>
-                        <span class="tool-name">PowerPoint</span>
-                    </div>
-                    <div class="tool-card">
-                        <svg class="brand-svg-native" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="11" fill="#00C4CC"/><text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="13" font-weight="800" font-family="sans-serif">C</text></svg>
-                        <span class="tool-name">Canva</span>
+                    <div class="category-tools-flex">
+                        <div class="tool-card">
+                            <img src="images/google-workspace.png" alt="Google Workspace" class="tool-img">
+                            <span class="tool-name">Google<br>Workspace</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/google-docs.png" alt="Google Docs" class="tool-img">
+                            <span class="tool-name">Google<br>Docs</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/google-sheets.png" alt="Google Sheets" class="tool-img">
+                            <span class="tool-name">Google<br>Sheets</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/google-drive.png" alt="Google Drive" class="tool-img">
+                            <span class="tool-name">Google<br>Drive</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/microsoft-word.png" alt="Microsoft Word" class="tool-img">
+                            <span class="tool-name">Microsoft<br>Word</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/microsoft-power-point.png" alt="Microsoft PowerPoint" class="tool-img">
+                            <span class="tool-name">Microsoft<br>PowerPoint</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/notion.png" alt="Notion" class="tool-img">
+                            <span class="tool-name">Notion</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="images/canva.png" alt="Canva" class="tool-img">
+                            <span class="tool-name">Canva</span>
+                        </div>
                     </div>
                 </div>
             </div>
