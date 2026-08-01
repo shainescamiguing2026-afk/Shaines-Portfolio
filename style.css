@@ -17,8 +17,8 @@ body {
 /* CONTAINERUL PRINCIPAL - Menține totul fix într-un singur ecran */
 .hero-section {
     width: 100%;
-    height: 100vh; /* Înălțime fixă cât ecranul */
-    padding: 2rem 4rem 3rem 4rem; /* Padding jos mai mare ca să ridice bara */
+    min-height: 100vh;
+    padding: 2rem 4rem 3rem 4rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -422,9 +422,151 @@ body {
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 900px) {
+    .hero-section {
+        min-height: auto;
+        padding: 1.5rem 1.5rem 2rem 1.5rem;
+    }
+
+    .hero-navbar {
+        flex-wrap: wrap;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .btn-download-cv {
+        width: 100%;
+        justify-content: center;
+        padding: 0.95rem 1rem;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-media {
+        height: auto;
+    }
+
+    .decorative-frame {
+        left: 50%;
+        top: 45%;
+        transform: translate(-50%, -50%);
+        width: min(90vw, 320px);
+        height: min(80vw, 340px);
+    }
+
+    .image-wrapper {
+        position: relative;
+        right: 0;
+        width: min(100%, 320px);
+        height: min(74vw, 360px);
+        margin: 0 auto;
+    }
+
+    .experience-badge {
+        bottom: -10px;
+        left: auto;
+        right: 14px;
+    }
+
+    .info-card-floating {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin: 1.5rem auto 0 auto;
+        padding: 18px 16px;
+    }
+
     .hero-features-bar {
         grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 700px) {
+    .hero-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        justify-content: flex-start;
+    }
+
+    .brand-info {
+        max-width: 100%;
+    }
+
+    .hero-title {
+        font-size: clamp(32px, 10vw, 42px);
+    }
+
+    .hero-description {
+        margin-bottom: 1.5rem;
+    }
+
+    .solutions-section {
+        padding: 40px 16px;
+    }
+
+    .solutions-section .solutions-title {
+        font-size: 28px;
+    }
+
+    .solutions-section .card-side {
+        padding: 16px 20px;
+    }
+
+    .solutions-section .flow-label {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-navbar {
+        gap: 0.75rem;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .btn-download-cv {
+        padding: 0.85rem 0.9rem;
+    }
+
+    .feature-text h4 {
+        font-size: 14px;
+    }
+
+    .feature-text p {
+        font-size: 12px;
+    }
+
+    .solutions-section .solutions-title {
+        font-size: 24px;
+        margin-bottom: 30px;
     }
 }
 

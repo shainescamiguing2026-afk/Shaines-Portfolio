@@ -258,11 +258,34 @@ body {
 }
 
 @media (max-width: 768px) {
-    .navbar { flex-direction: column; gap: 1.5rem; text-align: center; }
-    .nav-links { gap: 1.5rem; }
+    body { padding: 0 1.5rem; }
+    .navbar { flex-direction: column; gap: 1.2rem; text-align: center; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 1rem; width: 100%; }
+    .btn-download-top { width: 100%; justify-content: center; }
+    .about-section { padding: 3rem 0; }
+    .about-image-wrapper { max-width: min(100%, 420px); }
+    .image-floating-card {
+        position: static;
+        margin: 1.5rem auto 0 auto;
+        right: auto;
+        bottom: auto;
+        width: fit-content;
+    }
+    .about-title { font-size: 2.8rem; }
     .about-grid-text, .about-features-list { grid-template-columns: 1fr; gap: 1.5rem; }
+    .link-action { display: inline-block; margin-top: 2rem; }
 }
 
+@media (max-width: 540px) {
+    .about-title { font-size: 2.2rem; }
+    .about-subtitle { font-size: 0.8rem; }
+    .about-grid-text { gap: 1rem; }
+    .about-features-list { gap: 1rem; }
+    .skills-main-title { font-size: 2.8rem; }
+    .skills-description-area p { font-size: 0.95rem; }
+    .skills-header-grid { gap: 1.5rem; }
+    .skills-display-grid { gap: 1.5rem; }
+}
 
 
 /* --- ADĂUGARE SECȚIUNE SKILLS --- */

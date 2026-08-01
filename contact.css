@@ -244,7 +244,22 @@ body {
 }
 
 @media (max-width: 768px) {
-    .navbar { flex-direction: column; gap: 1.5rem; text-align: center; }
-    .nav-links { gap: 1.5rem; }
+    body { padding: 0 1.5rem; }
+    .navbar { flex-direction: column; gap: 1.2rem; text-align: center; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 1rem; width: 100%; }
+    .btn-download-top { width: 100%; justify-content: center; }
+    .contact-container { gap: 2.5rem; }
+    .contact-title { font-size: 2.8rem; }
+    .contact-row { flex-direction: column; align-items: flex-start; gap: 0.75rem; padding: 1.4rem 0; }
+    .contact-arrow { align-self: flex-end; }
     .contact-value { font-size: 0.95rem; }
+    .background-huge-text { font-size: 14rem; right: -10px; }
+}
+
+@media (max-width: 540px) {
+    .contact-title { font-size: 2.2rem; }
+    .contact-description { max-width: 100%; }
+    .page-indicator-line { padding-top: 0.5rem; }
+    .page-number { font-size: 0.65rem; }
+    .background-huge-text { display: none; }
 }

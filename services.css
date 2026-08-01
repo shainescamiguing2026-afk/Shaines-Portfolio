@@ -216,13 +216,25 @@ body {
     .services-main-title { font-size: 3.5rem; }
     .services-header-grid { grid-template-columns: 1fr; gap: 2rem; }
     .service-row { grid-template-columns: 1.2fr 1fr; gap: 2rem; }
-    .service-arrow-block { display: none; } /* Ascundem săgeata pe ecrane foarte mici */
+    .service-arrow-block { display: none; }
 }
 
 @media (max-width: 768px) {
-    .navbar { flex-direction: column; gap: 1.5rem; text-align: center; }
-    .nav-links { gap: 1.5rem; }
-    .service-row { grid-template-columns: 1fr; gap: 1rem; padding: 2rem 0; }
-    .service-left-block { flex-direction: row; gap: 1.5rem; }
+    body { padding: 0 1.5rem; }
+    .navbar { flex-direction: column; gap: 1.2rem; text-align: center; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 1rem; width: 100%; }
+    .btn-download-top { width: 100%; justify-content: center; }
+    .services-header-grid { gap: 1.5rem; }
+    .services-main-title { font-size: 2.8rem; }
+    .service-row { grid-template-columns: 1fr; gap: 1.2rem; padding: 1.8rem 0; }
+    .service-left-block { flex-direction: row; flex-wrap: wrap; gap: 1rem; }
     .service-name { font-size: 1.4rem; }
+    .service-desc-block p { max-width: 100%; }
+}
+
+@media (max-width: 540px) {
+    .services-main-title { font-size: 2.4rem; }
+    .service-number { font-size: 1rem; }
+    .service-name { font-size: 1.2rem; }
+    .service-desc-block p { font-size: 0.95rem; }
 }
